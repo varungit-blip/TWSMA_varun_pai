@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Kitchen - Food Waste Reduction Planner</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <h1>Smart Kitchen - Food Waste Reduction Planner</h1>
+        <p>
+          Add ingredients, track expiry dates, get smart recipe suggestions, and improve your waste score.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Add Ingredients</h2>
+          <form id="ingredientForm">
+            <input id="ingredientName" type="text" placeholder="Ingredient name (e.g. milk)" required />
+            <input id="ingredientExpiry" type="date" required />
+            <button type="submit">Add Ingredient</button>
+          </form>
+        </article>
+
+        <article class="card">
+          <h2>Ingredient List</h2>
+          <div id="ingredientList" class="list"></div>
+        </article>
+
+        <article class="card">
+          <h2>Expiry Alerts</h2>
+          <div id="alertsBox"></div>
+        </article>
+
+        <article class="card">
+          <h2>Recipe Suggestions</h2>
+          <div id="recipeBox"></div>
+        </article>
+
+        <article class="card">
+          <h2>Waste Score Dashboard</h2>
+          <p id="wasteScoreText" style="font-size: 1.8rem; margin: 4px 0;">0%</p>
+          <p id="wasteMeta" class="small"></p>
+          <div class="chart-wrap dashboard-charts">
+            <canvas id="wasteTrendChart" height="140"></canvas>
+            <canvas id="expiryPieChart" height="160"></canvas>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>Food Assistant Chatbot</h2>
+          <div id="chatWindow" class="chat-window">
+            <div class="msg bot">Ask me about recipes, expiry alerts, or storage tips.</div>
+          </div>
+          <p id="chatSource" class="small">Mode: aiml-intent</p>
+          <input id="chatInput" type="text" placeholder="Type your question..." />
+          <button id="sendChat" type="button" style="margin-top: 8px;">Send</button>
+        </article>
+      </section>
+    </main>
+    <script src="/script.js"></script>
+  </body>
+</html>

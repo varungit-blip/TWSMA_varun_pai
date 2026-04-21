@@ -1,0 +1,4 @@
+Flask
+scikit-learn
+google-cloud-dialogflow
+numpy
